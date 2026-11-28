@@ -1,0 +1,413 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cola",
+      "displayName": "Кола",
+      "category": "Sugar",
+      "aliases": [
+        "cola"
+      ],
+      "isContainer": false,
+      "hiddenSweetId": "",
+      "isAllowed": false
+    },
+    {
+      "id": "chocolate",
+      "displayName": "Шоколад",
+      "category": "Sugar",
+      "aliases": [
+        "kazahstan",
+        "chocolate"
+      ],
+      "isContainer": false,
+      "hiddenSweetId": "",
+      "isAllowed": false
+    },
+    {
+      "id": "mint_candy",
+      "displayName": "Мятная конфета",
+      "category": "Sugar",
+      "aliases": [
+        "mint_candy"
+      ],
+      "isContainer": false,
+      "hiddenSweetId": "",
+      "isAllowed": false
+    },
+    {
+      "id": "donut",
+      "displayName": "Пончик",
+      "category": "Sugar",
+      "aliases": [
+        "donut"
+      ],
+      "isContainer": false,
+      "hiddenSweetId": "",
+      "isAllowed": false
+    },
+    {
+      "id": "ginger_candy",
+      "displayName": "Имбирная конфета",
+      "category": "Sugar",
+      "aliases": [
+        "ginger_candy"
+      ],
+      "isContainer": false,
+      "hiddenSweetId": "",
+      "isAllowed": false
+    },
+    {
+      "id": "chips",
+      "displayName": "Чипсы",
+      "category": "Diabetic",
+      "aliases": [
+        "chips"
+      ],
+      "isContainer": false,
+      "hiddenSweetId": "",
+      "isAllowed": true
+    },
+    {
+      "id": "cheese",
+      "displayName": "Сыр",
+      "category": "Diabetic",
+      "aliases": [
+        "cheese"
+      ],
+      "isContainer": false,
+      "hiddenSweetId": "",
+      "isAllowed": true
+    },
+    {
+      "id": "nuts",
+      "displayName": "Орехи",
+      "category": "Diabetic",
+      "aliases": [
+        "nuts"
+      ],
+      "isContainer": false,
+      "hiddenSweetId": "",
+      "isAllowed": true
+    },
+    {
+      "id": "shoe",
+      "displayName": "Ботинок",
+      "category": "Normal",
+      "aliases": [
+        "shoe"
+      ],
+      "isContainer": true,
+      "hiddenSweetId": "ginger_candy",
+      "isAllowed": true
+    },
+    {
+      "id": "sock",
+      "displayName": "Носок",
+      "category": "Normal",
+      "aliases": [
+        "sock"
+      ],
+      "isContainer": true,
+      "hiddenSweetId": "ginger_candy",
+      "isAllowed": true
+    },
+    {
+      "id": "book",
+      "displayName": "Книга",
+      "category": "Normal",
+      "aliases": [
+        "book"
+      ],
+      "isContainer": true,
+      "hiddenSweetId": "chocolate",
+      "isAllowed": true
+    },
+    {
+      "id": "toothpaste",
+      "displayName": "Зубная паста",
+      "category": "Normal",
+      "aliases": [
+        "toothpaste",
+        "kalgate"
+      ],
+      "isContainer": true,
+      "hiddenSweetId": "ginger_candy",
+      "isAllowed": true
+    },
+    {
+      "id": "toothbrush",
+      "displayName": "Зубная щётка",
+      "category": "Normal",
+      "aliases": [
+        "toothbrush",
+        "brush"
+      ],
+      "isContainer": false,
+      "hiddenSweetId": "",
+      "isAllowed": true
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "guestsMin": 8,
+      "guestsMax": 10,
+      "itemsMin": 2,
+      "itemsMax": 3,
+      "containersMin": 0,
+      "containersMax": 0,
+      "hideChance": 0.0,
+      "spawnPool": [
+        "cola",
+        "shoe",
+        "toothbrush"
+      ],
+      "limits": [],
+      "minLooseSugar": 0,
+      "minContainers": 0,
+      "bossMessage": "Добро пожаловать на досмотр посылок в больницу. Сладости пациентам запрещены — убирайте сахар из посылок в утилизацию.",
+      "newStickers": [
+        "<b>ЗАПРЕЩЁНО (САХАР)</b>\nКола, шоколад, конфеты, пончики и имбирные конфеты нельзя пропускать.\nУбирайте их в утилизацию.",
+        "<b>МОЖНО ДИАБЕТИКАМ</b>\nЧипсы, сыр и орехи разрешены.",
+        "<b>ОБЫЧНЫЕ ВЕЩИ</b>\nОбувь, носки, книги, паста и щётки разрешены без ограничений.",
+        "<b>УТИЛИЗАЦИЯ</b>\nЗапрещённое убирайте вниз экрана. Разрешённое оставляйте в посылке."
+      ]
+    },
+    {
+      "day": 2,
+      "guestsMin": 8,
+      "guestsMax": 10,
+      "itemsMin": 3,
+      "itemsMax": 4,
+      "containersMin": 0,
+      "containersMax": 0,
+      "hideChance": 0.0,
+      "spawnPool": [
+        "cola",
+        "shoe",
+        "toothbrush",
+        "chocolate",
+        "sock"
+      ],
+      "limits": [],
+      "minLooseSugar": 0,
+      "minContainers": 0,
+      "bossMessage": "С сегодняшнего дня вам выданы ножницы. Вскрывайте ими упаковку и проверяйте содержимое посылок.",
+      "newStickers": [
+        "<b>НОЖНИЦЫ</b>\nВам выданы ножницы. Разрезайте упаковку вещей, чтобы проверить, что внутри.\nКонфеты резать нельзя — их просто убирайте в утилизацию."
+      ]
+    },
+    {
+      "day": 3,
+      "guestsMin": 8,
+      "guestsMax": 10,
+      "itemsMin": 3,
+      "itemsMax": 4,
+      "containersMin": 1,
+      "containersMax": 2,
+      "hideChance": 0.35,
+      "spawnPool": [
+        "cola",
+        "shoe",
+        "toothbrush",
+        "chocolate",
+        "sock",
+        "mint_candy",
+        "book"
+      ],
+      "limits": [],
+      "minLooseSugar": 0,
+      "minContainers": 0,
+      "bossMessage": "Посетители начали прятать сладости внутри вещей. Разрезайте контейнеры ножницами и проверяйте, что внутри.",
+      "newStickers": [
+        "<b>ПРЯТКА В ВЕЩАХ</b>\nБотинок, носок, книга и зубная паста могут скрывать сахар.\nРазрезайте их и убирайте находку в утилизацию."
+      ]
+    },
+    {
+      "day": 4,
+      "guestsMin": 8,
+      "guestsMax": 10,
+      "itemsMin": 3,
+      "itemsMax": 4,
+      "containersMin": 1,
+      "containersMax": 2,
+      "hideChance": 0.5,
+      "spawnPool": [
+        "cola",
+        "shoe",
+        "toothbrush",
+        "chocolate",
+        "sock",
+        "mint_candy",
+        "book",
+        "ginger_candy",
+        "toothpaste",
+        "chips"
+      ],
+      "limits": [
+        {
+          "id": "chips",
+          "value": 2
+        },
+        {
+          "id": "cheese",
+          "value": 2
+        },
+        {
+          "id": "nuts",
+          "value": 1
+        }
+      ],
+      "minLooseSugar": 0,
+      "minContainers": 0,
+      "bossMessage": "Теперь действуют лимиты: в одной посылке можно провезти не больше двух чипсов, двух сыров и одних орехов. Лишнее — в утилизацию.",
+      "newStickers": [
+        "<b>ЛИМИТЫ НА ЕДУ</b>\nЧипсы — не больше 2.\nСыр — не больше 2.\nОрехи — не больше 1.\nЛишнее убирайте в утилизацию."
+      ]
+    },
+    {
+      "day": 5,
+      "guestsMin": 8,
+      "guestsMax": 10,
+      "itemsMin": 3,
+      "itemsMax": 4,
+      "containersMin": 1,
+      "containersMax": 2,
+      "hideChance": 0.55,
+      "spawnPool": [
+        "cola",
+        "shoe",
+        "toothbrush",
+        "chocolate",
+        "sock",
+        "mint_candy",
+        "book",
+        "ginger_candy",
+        "toothpaste",
+        "chips",
+        "donut"
+      ],
+      "limits": [
+        {
+          "id": "chips",
+          "value": 2
+        },
+        {
+          "id": "cheese",
+          "value": 2
+        },
+        {
+          "id": "nuts",
+          "value": 1
+        }
+      ],
+      "minLooseSugar": 0,
+      "minContainers": 0,
+      "bossMessage": "В посылках чаще прячут сладости и превышают лимиты. Проверяйте каждую вещь.",
+      "newStickers": [
+        "<b>ВНИМАНИЕ</b>\nЧаще проверяйте упаковки: внутри может быть спрятан сахар."
+      ]
+    },
+    {
+      "day": 6,
+      "guestsMin": 10,
+      "guestsMax": 11,
+      "itemsMin": 4,
+      "itemsMax": 5,
+      "containersMin": 2,
+      "containersMax": 3,
+      "hideChance": 0.7,
+      "spawnPool": [
+        "cola",
+        "shoe",
+        "toothbrush",
+        "chocolate",
+        "sock",
+        "mint_candy",
+        "book",
+        "ginger_candy",
+        "toothpaste",
+        "chips",
+        "donut",
+        "cheese"
+      ],
+      "limits": [
+        {
+          "id": "chips",
+          "value": 2
+        },
+        {
+          "id": "cheese",
+          "value": 2
+        },
+        {
+          "id": "nuts",
+          "value": 1
+        }
+      ],
+      "minLooseSugar": 0,
+      "minContainers": 0,
+      "bossMessage": "Посылки стали больше и сложнее. Проверяйте лимиты и спрятанный сахар.",
+      "newStickers": [
+        "<b>ВНИМАНИЕ</b>\nПосылки стали больше и сложнее. Проверяйте лимиты и упаковки."
+      ]
+    },
+    {
+      "day": 7,
+      "guestsMin": 11,
+      "guestsMax": 11,
+      "itemsMin": 5,
+      "itemsMax": 5,
+      "containersMin": 1,
+      "containersMax": 3,
+      "hideChance": 0.8,
+      "spawnPool": [
+        "cola",
+        "shoe",
+        "toothbrush",
+        "chocolate",
+        "sock",
+        "mint_candy",
+        "book",
+        "ginger_candy",
+        "toothpaste",
+        "chips",
+        "donut",
+        "cheese",
+        "nuts"
+      ],
+      "limits": [
+        {
+          "id": "chips",
+          "value": 2
+        },
+        {
+          "id": "cheese",
+          "value": 2
+        },
+        {
+          "id": "nuts",
+          "value": 1
+        }
+      ],
+      "minLooseSugar": 2,
+      "minContainers": 1,
+      "bossMessage": "Посылки стали особенно коварными — проверяйте каждую внимательно.",
+      "newStickers": [
+        "<b>ВНИМАНИЕ</b>\nПосылки особенно коварные — проверяйте каждую внимательно."
+      ]
+    }
+  ],
+  "violations": {
+    "sugarChance": 0.4,
+    "limitBreakChance": 0.4,
+    "excessAllowedChance": 0.25
+  },
+  "messages": {
+    "forbiddenLeft": "Ошибка! В посылке остался запрещённый предмет «{0}». Сладости и прочую запрещёнку нужно убирать из посылки в утилизацию.",
+    "allowedRemoved": "Ошибка! Вы убрали из посылки разрешённый предмет «{0}». Разрешённое должно оставаться в посылке — убирать его нельзя.",
+    "limitRemoved": "Ошибка! Вы убрали слишком много «{0}». По лимиту в посылке можно провозить не больше {1}. Убирайте только лишнее.",
+    "limitLeft": "Ошибка! В посылке осталось слишком много «{0}»: {1}, а лимит — {2}. Лишнее нужно убрать в утилизацию."
+  }
+}
